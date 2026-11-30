@@ -40,7 +40,7 @@
   "labPaper": true,
   "highlight": true,
   "tags": [],
-  "highlightOrder": 3,
+  "highlightOrder": 4,
   "image": "/figures/adar1-fig1.webp",
   "theme": "rna-editing",
   "summary": "Smooth muscle cells in plaque express immunogenic double-stranded RNA. SMC ADAR1 editing keeps the RNA sensor MDA5 in check; losing it triggers an interferon response, larger plaques and calcification, linking a CAD-associated RNA-editing pathway to vascular disease.",

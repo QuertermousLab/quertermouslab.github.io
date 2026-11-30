@@ -1,0 +1,42 @@
+{
+  "title": "Single-Cell Dissociation of Mouse Vascular Tissue for Multiomic Profiling",
+  "authors": [
+    "João P Monteiro",
+    "Wenduo Gu",
+    "Daniel Y Li",
+    "Matthew D Worssam",
+    "Shreya Gupta",
+    "Sophia A Mahoney",
+    "Andrew Nguyen",
+    "Guyu Tracy Qin",
+    "Isabella Damiani",
+    "Siwen Zheng",
+    "Ramendra K Kundu",
+    "Trieu Nguyen",
+    "Thomas Quertermous",
+    "Brian T Palmisano",
+    "Chad S Weldy",
+    "Juyong Brain Kim",
+    "Robert C Wirka",
+    "Paul Cheng"
+  ],
+  "journal": "Journal of visualized experiments : JoVE",
+  "journalAbbrev": "J Vis Exp",
+  "year": 2026,
+  "date": "2026-11-20",
+  "doi": "10.3791/73814",
+  "pmid": "43102352",
+  "pmcid": null,
+  "url": "https://doi.org/10.3791/73814",
+  "abstract": "Vascular diseases, including atherosclerosis, aneurysm, and restenosis, involve complex yet carefully orchestrated cellular transitions occurring at the vessel wall. Across these conditions, perturbations in each of the major vascular and immune cell populations can influence disease burden and progression, often through non-cell-autonomous mechanisms. Defining the behavior, interactions, and state transitions of these cell populations is therefore essential for understanding disease mechanisms and developing targeted interventions. In the context of atherosclerosis, single-cell multiomic profiling has transformed our understanding of the disease by enabling the comprehensive characterization of cellular states and interactions at single-cell resolution. However, due to the highly fibrous and elastic nature of the arterial wall, commonly used cellular dissociation protocols often result in imbalanced isolation of different cell types. Differences in cell type proportions observed from vascular single-cell RNA-sequencing are frequently different from histological or spatial transcriptomic observations and may inadvertently miss important cell populations seen from these alternative methodologies. Here, we present an optimized vascular-targeted digestion protocol for single-cell isolation that has been readily adapted across different single-cell capture platforms, with high reproducibility, low noise across replicates, and balanced isolation of cell types that better reflect histological observations. In addition to reducing cell-type-specific isolation bias, this protocol generates high-quality single-cell RNA sequencing data with robust library complexity across all cell types, enabling the discovery of expression differences in lowly expressed transcription factors critical to understanding vascular biology.",
+  "pubTypes": [
+    "Journal Article",
+    "Video-Audio Media"
+  ],
+  "tqPosition": "middle",
+  "labPaper": true,
+  "highlight": false,
+  "tags": [],
+  "labPaperOverride": true,
+  "theme": "atlas"
+}

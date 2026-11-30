@@ -31,8 +31,9 @@
   "labPaper": true,
   "highlight": true,
   "tags": [],
-  "highlightOrder": 11,
+  "highlightOrder": 12,
   "theme": "gwas-mechanisms",
   "summary": "Pooled QTL mapping of TCF21 binding, chromatin accessibility and chromosomal looping in coronary artery smooth muscle cells pinpoints causal regulatory variants at CAD loci.",
-  "geo": "GSE113348"
+  "geo": "GSE113348",
+  "image": "/figures/tcf21-qtl-fig1.webp"
 }

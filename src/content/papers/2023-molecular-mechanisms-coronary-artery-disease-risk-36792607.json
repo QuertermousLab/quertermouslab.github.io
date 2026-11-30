@@ -34,7 +34,7 @@
   "labPaper": true,
   "highlight": true,
   "tags": [],
-  "highlightOrder": 8,
+  "highlightOrder": 9,
   "image": "/figures/pdgfd-fig1.webp",
   "theme": "gwas-mechanisms",
   "summary": "At the 11q22.3 CAD locus, a FOXC1-regulated variant controls PDGFD expression; PDGFD promotes SMC chondrogenic transition and inflammatory signaling in plaque, and its inhibition blunts these disease-associated cell states.",

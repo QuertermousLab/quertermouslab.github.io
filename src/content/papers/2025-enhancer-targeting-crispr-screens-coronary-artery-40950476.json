@@ -43,7 +43,7 @@
   "labPaper": true,
   "highlight": true,
   "tags": [],
-  "highlightOrder": 5,
+  "highlightOrder": 6,
   "image": null,
   "theme": "functional-genomics",
   "summary": "Genome-scale CRISPRi screens of CAD GWAS enhancers in human coronary artery smooth muscle cells link noncoding risk loci to target genes and shared gene programs, including ancestry- and sex-specific enhancer effects at 9p21.3.",

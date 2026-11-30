@@ -32,7 +32,7 @@
   "labPaper": true,
   "highlight": true,
   "tags": [],
-  "highlightOrder": 15,
+  "highlightOrder": 16,
   "theme": "atlas",
   "summary": "Integration of multiple single-cell datasets from human and mouse atherosclerosis defines a consensus map of vascular cell populations and their association with disease risk."
 }
