@@ -60,5 +60,7 @@
   "highlightOrder": 8,
   "theme": "smc-states",
   "collaborative": true,
-  "summary": "With the Lavine and Stitziel labs: modulated, FAP-expressing smooth muscle cells can be selectively targeted to modify atherosclerotic disease."
+  "summary": "With the Lavine and Stitziel labs: modulated, FAP-expressing smooth muscle cells can be selectively targeted to modify atherosclerotic disease.",
+  "image": "/figures/fap-smc-preprint-fig1.webp",
+  "imageCredit": "Figure 1 from the bioRxiv preprint (doi:10.1101/2025.03.03.641211), CC BY 4.0"
 }

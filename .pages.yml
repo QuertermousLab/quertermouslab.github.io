@@ -201,6 +201,7 @@ content:
       - { name: highlightOrder, label: Position among selected (1 = first), type: number }
       - { name: summary, label: Plain-language summary (for featured cards), type: text }
       - { name: image, label: Card image, type: image, options: { media: figures } }
+      - { name: imageCredit, label: Card image credit (source and licence), type: string }
       - { name: dataUrl, label: Data link, type: string }
       - { name: codeUrl, label: Code link, type: string }
       - { name: geo, label: GEO accession, type: string }

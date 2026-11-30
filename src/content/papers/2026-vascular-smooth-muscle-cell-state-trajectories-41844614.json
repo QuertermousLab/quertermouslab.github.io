@@ -43,5 +43,6 @@
   "summary": "A dense single-cell RNA + ATAC timecourse of mouse atherosclerosis traces smooth muscle cells as they transition into fibromyocyte and chondromyocyte states, identifies TCF21 and TEAD1 as regulators of these trajectories, and shows that CAD genetic risk concentrates in transitional SMC states.",
   "dataUrl": "https://cellxgene.cziscience.com/collections/7a3044e4-6b16-4693-9504-212d9a573f80",
   "geo": "GSE321762",
-  "codeUrl": "https://github.com/QuertermousLab/GWASanalytics"
+  "codeUrl": "https://github.com/QuertermousLab/GWASanalytics",
+  "imageCredit": "Figure 1, Li et al., Nat Commun 2026 (CC BY-NC-ND 4.0)"
 }

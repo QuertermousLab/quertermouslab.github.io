@@ -14,7 +14,7 @@ const art = d.theme ? themeArt[d.theme as keyof typeof themeArt] : undefined;
 ---
 <article class:list={['pcard card reveal', { 'pcard--compact': compact }]}>
   <a class="pcard__media" href={d.url} aria-hidden="true" tabindex="-1">
-    {d.image ? <img src={d.image} alt="" loading="lazy" /> : art ? (
+    {d.image ? <img src={d.image} alt={d.imageCredit ?? ''} title={d.imageCredit ?? undefined} loading="lazy" /> : art ? (
       <ThemeArt kind={art} uid={d.pmid} class="pcard__art" />
     ) : (
       <div class="pcard__placeholder"><span>{d.journalAbbrev}</span></div>

@@ -79,5 +79,6 @@
   "collaborative": true,
   "theme": "gwas-mechanisms",
   "image": "/figures/v2e2g-nature-fig1.webp",
-  "summary": "With the Stitziel lab and collaborators: single-nucleus multiome and Hi-C of human coronary arteries from dozens of donors build a genome-wide variant-to-enhancer-to-gene map, revealing caQTLs whose effects shift as SMCs become fibromyocytes, nominating AMOTL2 as a distal SMC CAD gene, and converging enhancer Perturb-seq on extracellular matrix remodelling."
+  "summary": "With the Stitziel lab and collaborators: single-nucleus multiome and Hi-C of human coronary arteries from dozens of donors build a genome-wide variant-to-enhancer-to-gene map, revealing caQTLs whose effects shift as SMCs become fibromyocytes, nominating AMOTL2 as a distal SMC CAD gene, and converging enhancer Perturb-seq on extracellular matrix remodelling.",
+  "imageCredit": "Figure 1, Amrute et al., Nature 2026 (CC BY-NC-ND 4.0)"
 }

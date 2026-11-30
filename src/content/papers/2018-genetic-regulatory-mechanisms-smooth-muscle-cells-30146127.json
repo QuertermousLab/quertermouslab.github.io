@@ -36,5 +36,7 @@
   "tags": [],
   "highlightOrder": 15,
   "theme": "gwas-mechanisms",
-  "summary": "Genetics of gene expression in human coronary artery smooth muscle cells maps regulatory mechanisms onto CAD risk loci."
+  "summary": "Genetics of gene expression in human coronary artery smooth muscle cells maps regulatory mechanisms onto CAD risk loci.",
+  "image": "/figures/hcasmc-eqtl-preprint-fig1.webp",
+  "imageCredit": "Figure 1 from the bioRxiv preprint (doi:10.1101/309559), CC BY-NC-ND 4.0"
 }

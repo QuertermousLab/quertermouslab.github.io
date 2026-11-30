@@ -33,5 +33,7 @@
   "tags": [],
   "highlightOrder": 10,
   "theme": "smc-states",
-  "summary": "The CAD gene SMAD3 governs smooth muscle cell fate in atherosclerosis, restraining chondromyocyte transition and adverse plaque remodeling and calcification."
+  "summary": "The CAD gene SMAD3 governs smooth muscle cell fate in atherosclerosis, restraining chondromyocyte transition and adverse plaque remodeling and calcification.",
+  "image": "/figures/smad3-preprint-fig1.webp",
+  "imageCredit": "Figure 1 from the Research Square preprint (doi:10.21203/rs.3.rs-708882/v1), CC BY 4.0"
 }

@@ -40,5 +40,6 @@
   "image": "/figures/vascular-epigenome-synopsis.webp",
   "theme": "atlas",
   "summary": "Single-cell chromatin accessibility and gene expression across three vascular sites show that enhancer landscapes retain developmental origin, and ChromBPNet deep-learning models predict cell type– and site-specific effects of disease variants.",
-  "geo": "GSE296197"
+  "geo": "GSE296197",
+  "imageCredit": "Synopsis figure, Weldy et al., Mol Syst Biol 2025 (CC BY 4.0)"
 }

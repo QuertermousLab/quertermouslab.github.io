@@ -31,6 +31,8 @@ const papers = defineCollection({
     highlightOrder: z.number().nullish(),
     summary: z.string().nullish(),
     image: z.string().nullish(),
+    // attribution for the card image, e.g. a preprint figure reused under CC BY
+    imageCredit: z.string().nullish(),
     theme: z.string().nullish(),
     dataUrl: z.string().nullish(),
     codeUrl: z.string().nullish(),
