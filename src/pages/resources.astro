@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { athenaPortal, dataResources, github, igvf } from '../data/site';
+import { athenaPortal, dataResources, github, igvf, perturbAtlas } from '../data/site';
 ---
 <Base title="Resources" description="Open data, code and tools from the Quertermous Lab.">
   <section class="page-hero">
@@ -22,6 +22,13 @@ import { athenaPortal, dataResources, github, igvf } from '../data/site';
           <p>Parse Perturb-seq and TAP-seq CRISPRi screens of CAD genes and enhancers in human coronary artery SMCs, and in vivo
             AAV Perturb-seq in mouse aortic SMCs. Some datasets are still being processed and are not yet public.</p>
           <div class="rcard__links"><a href={igvf.portal}>Open →</a><a href="/research/#functional-genomics">About the screens</a></div>
+        </article>
+        <article class="card rcard rcard--atlas reveal">
+          <span class="rcard__kind">Interactive data · Perturb Atlas</span>
+          <h3><a href={perturbAtlas}>Perturb Atlas</a></h3>
+          <p>Browse our CRISPRi Perturb-seq and TAP-seq screens in coronary artery SMCs and mouse aorta: the genes each perturbation
+            changes, the perturbations that change a gene, and enhancer–gene links at CAD loci. Results download as CSV.</p>
+          <div class="rcard__links"><a href={perturbAtlas}>Open →</a><a href="https://github.com/QuertermousLab/workflows">Code</a></div>
         </article>
         {dataResources.map((r) => (
           <article class="card rcard reveal">
@@ -82,4 +89,5 @@ import { athenaPortal, dataResources, github, igvf } from '../data/site';
   .athena__note { font-size: .88rem; color: #b8a3a8; margin: 14px 0 0; }
   @media (max-width: 900px) { .athena { grid-template-columns: 1fr; } }
   .rcard--igvf { border-top-color: var(--endo); background: linear-gradient(160deg, #f0faf8, #fff 60%); }
+  .rcard--atlas { border-top-color: var(--vein); background: linear-gradient(160deg, #eef2fa, #fff 60%); }
 </style>
