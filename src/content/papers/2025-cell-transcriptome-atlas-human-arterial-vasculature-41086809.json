@@ -51,6 +51,6 @@
   "labPaperOverride": true,
   "summary": "A single-cell and spatial atlas of eight human arterial beds reveals segment-specific smooth muscle, fibroblast and endothelial programs that reflect embryonic origin, and maps vascular disease GWAS signals onto these cell populations.",
   "dataUrl": "https://cellxgene.cziscience.com/collections/8f17ac63-aaba-44b5-9b78-60f121da4c2f",
-  "codeUrl": "https://github.com/QuertermousLab/czi_rna",
+  "codeUrl": "https://github.com/QuertermousLab/papers/tree/main/czi_rna",
   "imageCredit": "Graphical abstract, Zhao et al., Cell Genomics 2025 (CC BY-NC 4.0)"
 }

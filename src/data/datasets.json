@@ -4,7 +4,7 @@
     "kind": "Interactive data · CELLxGENE",
     "url": "https://cellxgene.cziscience.com/collections/8f17ac63-aaba-44b5-9b78-60f121da4c2f",
     "desc": "Single-cell and spatial transcriptomes of healthy human arterial segments. Zhao et al., Cell Genomics 2025.",
-    "code": "https://github.com/QuertermousLab/czi_rna"
+    "code": "https://github.com/QuertermousLab/papers/tree/main/czi_rna"
   },
   {
     "title": "Atherosclerosis SMC timecourse",

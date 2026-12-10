@@ -12,4 +12,4 @@ endothelial cells across eight anatomically distinct human arteries, shows how e
 shapes adult vascular identity, maps vascular disease GWAS variants onto segment-specific programs,
 and catalogues cell type–specific long noncoding RNAs.
 
-Explore the data on [CELLxGENE](https://cellxgene.cziscience.com/collections/8f17ac63-aaba-44b5-9b78-60f121da4c2f); code is on [GitHub](https://github.com/zhaoshuoxp/czi_rna).
+Explore the data on [CELLxGENE](https://cellxgene.cziscience.com/collections/8f17ac63-aaba-44b5-9b78-60f121da4c2f); code is on [GitHub](https://github.com/QuertermousLab/papers/tree/main/czi_rna).
