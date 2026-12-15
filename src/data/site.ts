@@ -47,3 +47,25 @@ export const igvf = {
 
 /** Lab GitHub organization. */
 export const github = { org: 'https://github.com/QuertermousLab' };
+
+/** Software listed under "Code on GitHub" on the Resources page. */
+export const software = [
+  {
+    name: 'Omics Studio',
+    kind: 'Genomics viewers · self-hosted',
+    url: 'https://github.com/QuertermousLab/omics-studio',
+    desc: 'Self-hosted tools for a lab’s genomics data: Genome Canvas (IGV.js genome browser) and GREAT, Omics Canvas spatial, single-cell, multiome/ATAC and CRISPR screen viewers, and native macOS apps.',
+  },
+  {
+    name: 'Refract',
+    kind: 'Graphs & statistics · desktop app',
+    url: 'https://github.com/zhaoshuoxp/Refract',
+    desc: 'Graphs and statistics for scientists: a free desktop app that opens and saves .prism and .pzfx project files, with 49 analyses checked value for value and reproducible Python scripts.',
+  },
+  {
+    name: 'Open Vector Editor Desktop',
+    kind: 'Plasmid & sequence editor · desktop app',
+    url: 'https://github.com/zhaoshuoxp/OpenVectorEditor',
+    desc: 'A cross-platform desktop vector editor for plasmid maps and DNA sequences, built on TeselaGen’s Open Vector Editor, with installers for macOS and Windows.',
+  },
+];

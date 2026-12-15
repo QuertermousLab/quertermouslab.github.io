@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { athenaPortal, dataResources, github, igvf, perturbAtlas } from '../data/site';
+import { athenaPortal, dataResources, github, igvf, perturbAtlas, software } from '../data/site';
 ---
 <Base title="Resources" description="Open data, code and tools from the Quertermous Lab.">
   <section class="page-hero">
@@ -66,8 +66,19 @@ import { athenaPortal, dataResources, github, igvf, perturbAtlas } from '../data
     <div class="container">
       <div class="section-head reveal">
         <div><span class="eyebrow">Open source</span><h2>Code on GitHub</h2>
-          <p class="lede">Pipelines and analysis code for our single-cell, epigenomic, Perturb-seq and GWAS integration work are shared on GitHub.</p></div>
+          <p class="lede">Pipelines and analysis code for our single-cell, epigenomic, Perturb-seq and GWAS integration work, and the software we build for the lab, are shared on GitHub.</p></div>
         <a class="btn btn--light" href={github.org}>github.com/QuertermousLab →</a>
+      </div>
+      <h3 class="res__sub reveal">Software</h3>
+      <div class="res">
+        {software.map((s) => (
+          <article class="card rcard rcard--sw reveal">
+            <span class="rcard__kind">{s.kind}</span>
+            <h3><a href={s.url}>{s.name}</a></h3>
+            <p>{s.desc}</p>
+            <div class="rcard__links"><a href={s.url}>GitHub →</a></div>
+          </article>
+        ))}
       </div>
     </div>
   </section>
@@ -88,6 +99,8 @@ import { athenaPortal, dataResources, github, igvf, perturbAtlas } from '../data
   .athena__cta { display: flex; gap: 12px; flex-wrap: wrap; }
   .athena__note { font-size: .88rem; color: #b8a3a8; margin: 14px 0 0; }
   @media (max-width: 900px) { .athena { grid-template-columns: 1fr; } }
+  .res__sub { margin: 8px 0 16px; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); }
+  .rcard--sw { border-top-color: var(--vein); }
   .rcard--igvf { border-top-color: var(--endo); background: linear-gradient(160deg, #f0faf8, #fff 60%); }
   .rcard--atlas { border-top-color: var(--vein); background: linear-gradient(160deg, #eef2fa, #fff 60%); }
 </style>
